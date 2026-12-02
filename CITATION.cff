@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Conformal risk control for RNA secondary structure under family shift"
+authors:
+  - family-names: Doan
+    given-names: Binh Duy
+    affiliation: "The University of Danang - University of Science and Education"
+license: MIT
+repository-code: "https://github.com/duybinh3004/rna-conformal-ss"
+version: "1.0.0"
+date-released: 2026-12-02
+keywords:
+  - RNA secondary structure
+  - conformal prediction
+  - conformal risk control
+  - distribution shift

@@ -1,0 +1,11 @@
+ViennaRNA==2.8.0
+mxfold2 @ git+https://github.com/mxfold/mxfold2.git
+numpy
+pandas
+pyarrow
+scipy
+matplotlib
+datasets
+tqdm
+requests
+# system package: cd-hit (apt-get install cd-hit)
