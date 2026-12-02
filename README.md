@@ -33,6 +33,7 @@ notebooks/            the analysis, in the order it was run (Google Colab)
   exploratory/                                earlier runs before leakage filtering (not used in the paper)
 tests/                synthetic-data checks of conformal_core (run: python tests/test_core.py)
 data/                 filtered sequence identifiers and family assignments (see data/README.md)
+                      base-pair probability matrices: https://doi.org/10.5281/zenodo.24744511
 ```
 
 The notebooks were written for teaching and contain explanations in Vietnamese; code, variable names and outputs are in English.

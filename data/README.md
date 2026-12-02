@@ -12,4 +12,4 @@ Small derived files needed to reproduce the analysis without rerunning the filte
 
 Identifiers `sXXXXX` (ArchiveII) and `bXXXXX` (bpRNA-new) are assigned in notebooks 01 and 05 in the order of the source files; ArchiveII identifiers map to the original `id` field of `multimolecule/archiveii` (column `orig_id`), and bpRNA-new identifiers to the original file names (column `orig` of `bprna_new_families.csv`).
 
-Base-pair probability matrices (sparse `.npz`, one per sequence and predictor) are archived separately on Zenodo because of their size.
+Base-pair probability matrices (sparse `.npz`, one per sequence and predictor; 54 MB zipped) are archived separately on Zenodo: https://doi.org/10.5281/zenodo.24744511
