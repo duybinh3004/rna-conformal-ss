@@ -4,7 +4,7 @@ title: "Conformal risk control for RNA secondary structure under family shift"
 authors:
   - family-names: Doan
     given-names: Binh Duy
-    affiliation: "The University of Danang - University of Science and Education"
+    affiliation: "Faculty of Mathematics and Information Technology, The University of Danang, University of Science and Education"
 license: MIT
 repository-code: "https://github.com/duybinh3004/rna-conformal-ss"
 version: "1.0.0"
