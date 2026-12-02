@@ -1,5 +1,7 @@
 # Conformal risk control for RNA secondary structure under family shift
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24744308.svg)](https://doi.org/10.5281/zenodo.24744308)
+
 Code for the paper
 
 > B. D. Doan, "Conformal Guarantees for RNA Secondary Structure Prediction Break Under Family-Level Distribution Shift," submitted to *IEEE Transactions on Computational Biology and Bioinformatics*, 2026.

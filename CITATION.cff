@@ -8,6 +8,7 @@ authors:
 license: MIT
 repository-code: "https://github.com/duybinh3004/rna-conformal-ss"
 version: "1.0.0"
+doi: "10.5281/zenodo.24744308"
 date-released: 2026-12-02
 keywords:
   - RNA secondary structure
